@@ -692,6 +692,7 @@ def restore_db_from_text_code(code_str: str):
 
 def check_app_lock_status():
     """بررسی وضعیت انقضای نسخه یا دستکاری تاریخ گوشی"""
+    return False, ""
     try:
         today_str = datetime.now().strftime("%Y-%m-%d")
         today_dt = datetime.strptime(today_str, "%Y-%m-%d")

@@ -10,7 +10,7 @@ import time
 from datetime import datetime, timedelta
 import inspect
 
-# --- سازگارکننده خودکار کدهای فلت 0.24 با فلت نسخه جدید. (1.0+) ---
+# --- سازگارکننده خودکار کدهای فلت 0.24 با فلت نسخه جدید (1.0+) ---
 if not hasattr(ft, "app") and hasattr(ft, "run"):
     ft.app = lambda target=None, *a, **kw: ft.run(target or a[0], **kw)
 
@@ -785,21 +785,21 @@ def main(page: ft.Page):
     BOTH_BLEND_BORDER = "#E5BFA1" # حاشیه گرم میانه
 
     THEMES = {
-        "cafe": {
-            "BG_CREAM": "#F6EFE6",
-            "CARD_IVORY": "#FFFDF9",
-            "SURFACE_LATTE": "#EFE5D8",
-            "CHIP_LATTE": "#E5D3BE",
-            "BORDER_SAND": "#E4D5C3",
-            "BORDER_WARM": "#D4C0A8",
-            "ESPRESSO_DARK": "#4A2E1B",
-            "MOCHA_PRIMARY": "#9C623E",
-            "CARAMEL_ACCENT": "#C27D48",
-            "TEXT_MUTED": "#846752",
-            "DISABLED_BG": "#E6D8C8",
-            "DISABLED_TEXT": "#A68E77",
-            "HEADER_GRAD": ["#8A5434", "#A66B46", "#C2845B"],
-            "HEADER_SHADOW": "#8A5434",
+                "cafe": {
+            "BG_CREAM": "#F3E7D8",          # کرم گرم‌تر تا کارت‌های سفید کاملاً بیرون بزنن
+            "CARD_IVORY": "#FFFFFF",        # سفید خالص برای تفکیک واضح کارت‌ها
+            "SURFACE_LATTE": "#EBD9C4",     # لاته عمیق‌تر برای کادرهای ورودی
+            "CHIP_LATTE": "#DEC2A3",        # پس‌زمینه مشخص‌تر برای بج‌ها و دکمه‌های فرعی
+            "BORDER_SAND": "#D4B99C",       # حاشیه واضح‌تر دور کارت‌ها
+            "BORDER_WARM": "#BE9B78",       # حاشیه پررنگ‌تر برای فیلدها
+            "ESPRESSO_DARK": "#2B160B",     # اسپرسو خیلی تیره برای خوانایی بالای متن‌ها
+            "MOCHA_PRIMARY": "#6F3A1A",     # موکا/قهوه‌ای برشته و پرقدرت برای دکمه‌ها
+            "CARAMEL_ACCENT": "#D47420",    # کاراملی زنده و گرم برای گرادیان و تاکید
+            "TEXT_MUTED": "#6A4B37",        # قهوه‌ای خواناتر برای متن‌های فرعی
+            "DISABLED_BG": "#E0CDB8",
+            "DISABLED_TEXT": "#93755B",
+            "HEADER_GRAD": ["#4A230D", "#6F3A1A", "#B86228"],
+            "HEADER_SHADOW": "#4A230D",
             "HEADER_ICON": ft.icons.COFFEE_ROUNDED,
         },
         "restaurant": {

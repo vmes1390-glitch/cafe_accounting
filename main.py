@@ -10,7 +10,7 @@ import time
 from datetime import datetime, timedelta
 import inspect
 
-# --- سازگارکننده خودکار کدهای فلت 0.24 با فلت نسخه جدید (1.0+) ---
+# --- سازگارکننده خودکار کدهای فلت 0.24 با فلت نسخه جدید. (1.0+) ---
 if not hasattr(ft, "app") and hasattr(ft, "run"):
     ft.app = lambda target=None, *a, **kw: ft.run(target or a[0], **kw)
 
